@@ -6,9 +6,16 @@
   <description>군산 학교별 내신·과목별 화상과외 학습 전략</description>
   <language>ko-kr</language>
   <atom:link href="https://slovrest.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 21 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 25 Nov 2026 09:00:00 +0900</lastBuildDate>
 
   <!-- RSS_ITEMS_START -->
+  <item>
+    <title>군산서초등학교 학부모님이 묻는, 수학 익힘책 숙제는 하는데 교과서 복습은 안 하는 아이</title>
+    <link>https://slovrest.com/blog/gunsan-seo-es-ikimchaek-bokseup-an-handa.html</link>
+    <guid>https://slovrest.com/blog/gunsan-seo-es-ikimchaek-bokseup-an-handa.html</guid>
+    <description>익힘책 문제만 풀고 교과서 개념 설명은 다시 안 보는 아이가 많아요. 군산서초등학교 학생이 익힘책 숙제와 교과서 복습을 함께 챙기도록 돕는 법을 정리했어요.</description>
+    <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
+  </item>
   <item>
     <title>군산미성초등학교 학부모님이 묻는, 색종이 접기는 잘하는데 도형 문제만 보면 어려워하는 아이</title>
     <link>https://slovrest.com/blog/gunsan-miseong-es-dohyeong-munje-eoryeowo.html</link>
